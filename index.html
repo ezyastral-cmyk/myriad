@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Myriad · AI agents that ask before they spend</title>
+<meta name="description" content="A Mac app for running a small team of AI agents with your own API keys. See the plan and the most it can cost before anything paid starts.">
+<meta property="og:title" content="Myriad">
+<meta property="og:description" content="AI agents that ask before they spend. For Mac.">
+<meta property="og:image" content="https://ezyastral-cmyk.github.io/myriad/board.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101012">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:dark;--canvas:#101012;--panel:#18181b;--card:#1c1c1e;--control:#27272b;--line:rgb(255 255 255/8%);--text:#f5f5f7;--soft:#a1a1a7;--lime:#c8f03c;--ink:#192009}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--text);font:17px/1.55 -apple-system,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+a{color:var(--text);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:6px}
+h1,h2{letter-spacing:-.025em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);font-weight:600}
+h2{font-size:clamp(27px,3.4vw,36px);font-weight:600}
+h3{font-size:17px;font-weight:600;margin:0 0 4px}
+p{margin:0;color:var(--soft);text-wrap:pretty}
+img,video{display:block;width:100%;height:auto}
+header .wrap{display:flex;align-items:center;gap:12px;height:72px}
+header img{width:32px}
+header strong{font-size:19px;letter-spacing:-.02em;margin-right:auto}
+header a{text-decoration:none;color:var(--soft);font-size:15px;padding:10px 0 10px 12px}
+header a:hover{color:var(--text)}
+.hero{padding:64px 0 48px}
+.hero p{font-size:20px;max-width:600px;margin:20px 0 28px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.button{display:inline-block;background:var(--lime);color:var(--ink);font-weight:600;text-decoration:none;border-radius:999px;padding:13px 24px}
+.button:hover{background:#d6f76a}
+.small{font-size:14px}
+.shot{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.sample{font-size:14px;margin-top:12px}
+section{padding:72px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.pair p{margin-top:16px;max-width:440px}
+.pair .narrow{max-width:420px;width:100%;margin-inline:auto}
+.flip>:first-child{order:2}
+.top p{margin:16px 0 28px;max-width:600px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px;margin-top:32px}
+.panel{background:var(--panel);border-block:1px solid var(--line)}
+ol{margin:20px 0 0;padding-left:22px;color:var(--soft)}
+li{padding:4px 0 4px 4px}
+li b{color:var(--text);font-weight:600}
+code{display:block;font:13px/1.5 "SF Mono",ui-monospace,monospace;color:var(--text);background:var(--control);border-radius:12px;padding:12px 16px;margin-top:10px;overflow-wrap:anywhere}
+.get{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.get p{margin:16px 0 24px}
+.get .small{margin:16px 0 0}
+footer{padding:32px 0 48px;font-size:14px;color:var(--soft)}
+@media(max-width:800px){
+ body{font-size:16px}
+ .hero{padding:36px 0 32px}.hero p{font-size:18px}
+ section{padding:48px 0}
+ .pair,.get,.facts{grid-template-columns:1fr;gap:32px}
+ .facts{gap:24px}
+ .flip>:first-child{order:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="mark.png" alt="" width="237" height="230"><strong>Myriad</strong><a href="#safety">Safety</a><a href="#download">Download</a></div></header>
+<main>
+<div class="wrap hero">
+ <h1>AI agents that ask before they spend.</h1>
+ <p>Myriad is a Mac app for running a small team of AI agents with your own API keys. You see the plan and the most it can cost before anything paid starts.</p>
+ <div class="go"><a class="button" href="#download">Download for Mac</a><span class="small" style="color:var(--soft)">Version 0.19.0, early release. Apple silicon, macOS 13 or later.</span></div>
+</div>
+<div class="wrap">
+ <div class="shot"><img src="board.png" width="1800" height="1118" alt="The Myriad Board. Atlas, the leader, has given tasks to a designer and a developer, who are both working. The run has used 8 cents of a 1 dollar limit, including money on hold."></div>
+ <p class="sample">Screenshots show the real app with a sample job, model and prices.</p>
+</div>
+
+<section class="wrap pair">
+ <div><h2>Read the plan first</h2><p>Give Atlas one job. It suggests who does what, and you can edit a task, leave one out, or stop. The most it can cost is right above the button.</p><p>Don’t want to approve each step? Auto-run lets you approve one maximum for the whole run. It still stops for questions and when a budget reaches 80%.</p></div>
+ <div class="shot narrow"><img loading="lazy" src="approve.png" width="1040" height="1440" alt="Reviewing Atlas's plan. Two tasks can be edited or unticked, with a maximum cost of 0.084 dollars above the Approve 2 tasks button."></div>
+</section>
+
+<section class="wrap pair flip">
+ <div><h2>Set a limit for the day, week and month</h2><p>Myriad tells you at 80%, and won’t start a request that could go over. Each run and each agent can have a limit too.</p><p>If it doesn’t know a model’s price, it won’t start a paid request until you confirm one.</p></div>
+ <div class="shot narrow"><img loading="lazy" src="budgets.png" width="1040" height="860" alt="The Budgets window with 2 dollars a day, 8 dollars a week and 20 dollars a month."></div>
+</section>
+
+<section class="wrap top">
+ <h2>Open what they made</h2><p>Agents make web pages and documents. Preview them on the Board, compare versions, ask for changes, or export the file.</p>
+ <div class="shot"><img loading="lazy" src="page.png" width="1800" height="1118" alt="A finished landing page for a coffee shop open beside the Board, with Export and Request changes buttons."></div>
+</section>
+
+<section class="wrap top">
+ <h2>Watch a whole job</h2><p>A team makes a game night invitation, gets it reviewed and fixes it. Two minutes, no sound. The AI replies in this video were written in advance.</p>
+ <div class="shot"><video controls preload="none" playsinline poster="replay.png" width="1440" height="900" src="game-night.mp4" aria-label="Screen recording of Myriad making a game night invitation"></video></div>
+</section>
+
+<section class="panel" id="safety"><div class="wrap">
+ <h2>What happens to your keys and work</h2>
+ <div class="facts">
+  <div><h3>Keys stay in macOS Keychain</h3><p>They’re never written to a plain file, and only go to the provider they belong to.</p></div>
+  <div><h3>No tracking</h3><p>Myriad has no account, analytics or ads.</p></div>
+  <div><h3>Jobs go to the provider you choose</h3><p>Their terms and prices apply. With Ollama or LM Studio on your Mac, you can use local models instead.</p></div>
+  <div><h3>Runs are saved on your Mac</h3><p>Myriad doesn’t encrypt them, so anyone who can use your Mac account could read them.</p></div>
+ </div>
+ <!--VIRUSTOTAL-->
+</div></section>
+
+<section class="wrap get" id="download">
+ <div>
+  <h2>Download Myriad</h2>
+  <p>This is an early release. It has been tested with simulated AI providers, but not yet with live ones, so start with a small limit. Demo mode works without a key.</p>
+  <a class="button" href="https://github.com/ezyastral-cmyk/myriad/releases/download/v0.19.0/Myriad-0.19.0-mac-arm64.zip">Download 0.19.0 (120 MB)</a>
+  <p class="small">You’ll need your own API key or a local model to run real jobs. Set up for OpenAI, Claude, Gemini, Grok, DeepSeek, Mistral, OpenRouter, Groq, Cerebras, Cloudflare, Ollama and LM Studio.</p>
+ </div>
+ <div>
+  <h3>Opening it the first time</h3>
+  <p style="margin:4px 0 0">Apple hasn’t checked this version, so macOS will warn you and block it at first.</p>
+  <ol>
+   <li>Unzip it and move Myriad to Applications.</li>
+   <li>Open it once, then close the warning.</li>
+   <li>Go to <b>System Settings → Privacy &amp; Security</b> and choose <b>Open Anyway</b>.</li>
+  </ol>
+  <h3 style="margin-top:28px">Check that your download is the same file</h3>
+  <p style="margin:4px 0 0">Run <b style="font-weight:600;color:var(--text)">shasum -a 256</b> on the zip in Terminal. It should show:</p>
+  <code>431cb927bd9b4cb60d1fe305dd6f9a1263511338a81b036c29b8eec4267203ce</code>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">Myriad isn’t affiliated with the AI providers it connects to. <a href="https://github.com/ezyastral-cmyk/myriad/issues" style="color:inherit">Report a problem</a></div></footer>
+</body>
+</html>
