@@ -4,7 +4,7 @@
 
 Put a whole AI team on one job. Watch them design, build and review it live, and see the most it can cost before you say yes.
 
-**[See the website](https://ezyastral-cmyk.github.io/myriad/)** · **[Download for Mac](https://github.com/ezyastral-cmyk/myriad/releases/download/v0.19.2/Myriad-0.19.2-mac-arm64.zip)** · **[VirusTotal for 0.19.0: 0 of 64](https://www.virustotal.com/gui/file/f62904b8fac07aada9d1511f5e55da3205ce02dcb228be7e60051195db311f15)**
+**[See the website](https://usemyriad.github.io/)** · **[Download for Mac](https://github.com/ezyastral-cmyk/myriad/releases/download/v0.19.2/Myriad-0.19.2-mac-arm64.zip)** · **[VirusTotal for 0.19.0: 0 of 64](https://www.virustotal.com/gui/file/f62904b8fac07aada9d1511f5e55da3205ce02dcb228be7e60051195db311f15)**
 
 ![The Myriad Board with a team working](board.png)
 
