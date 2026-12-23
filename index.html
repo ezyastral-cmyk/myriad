@@ -54,6 +54,9 @@ code{display:block;font:13px/1.5 "SF Mono",ui-monospace,monospace;color:var(--te
 .get p{margin:16px 0 24px}
 .get .small{margin:16px 0 0}
 footer{padding:32px 0 48px;font-size:14px;color:var(--soft)}
+.maker{display:flex;align-items:center;gap:14px;margin-bottom:20px;font-size:16px;color:var(--text)}
+.maker img{width:48px}
+.maker .name{width:140px}
 @media(max-width:800px){
  body{font-size:16px}
  .hero{padding:36px 0 32px}.hero p{font-size:18px}
@@ -100,8 +103,8 @@ details p{padding:0 0 20px;max-width:680px}
  <div class="shot"><img src="board.png" width="1800" height="1118" alt="The Myriad Board. Atlas, the leader, has given tasks to a designer and a developer, who are both working. The run has used 8 cents of a 1 dollar limit, including money on hold."></div>
  <p class="sample">Screenshots show the real app with a sample job, model and prices.</p>
  <div class="proof">
-  <div><b>0 of 64</b><span>virus scanners flagged it. <a href="#scan">See the scan</a></span></div>
-  <div><b>239 of 239</b><span>automated tests passed</span></div>
+  <div><b>0 of 64</b><span>virus scanners flagged version 0.19.0. <a href="#scan">See the scan</a></span></div>
+  <div><b>277 of 277</b><span>automated tests passed</span></div>
   <div><b>11</b><span>AI providers and local apps to choose from</span></div>
   <div><b>Zero</b><span>tracking, ads or Myriad accounts</span></div>
  </div>
@@ -155,7 +158,7 @@ details p{padding:0 0 20px;max-width:680px}
  <h2>64 virus scanners. Zero flags.</h2>
  <p>VirusTotal ran the Myriad 0.19.0 app past 64 security tools on 22 December 2026. None of them flagged it. Don’t take our word for it: <a href="https://www.virustotal.com/gui/file/f62904b8fac07aada9d1511f5e55da3205ce02dcb228be7e60051195db311f15">open the live report</a>.</p>
  <a class="shot" href="https://www.virustotal.com/gui/file/f62904b8fac07aada9d1511f5e55da3205ce02dcb228be7e60051195db311f15" style="display:block"><img loading="lazy" src="virustotal.png" width="1250" height="796" alt="VirusTotal report: 0 of 64, no security vendors flagged this file as malicious. Avast, AVG, BitDefender, ClamAV, CrowdStrike Falcon and others show Undetected."></a>
- <p class="small" style="margin:16px 0 0;max-width:720px">The scan used a different zip of the same app, so its SHA-256 isn’t the one listed under Download. The app’s own signature fingerprint (CDHash) is the same in both: <span style="overflow-wrap:anywhere;color:var(--text)">90503b3a9d101b20bda142ee6229e7bd296430a7</span>. No scan can promise that a file is safe.</p>
+ <p class="small" style="margin:16px 0 0;max-width:720px">This scan is of version 0.19.0. The download is now 0.19.2, which adds security and other fixes and hasn’t been scanned yet. No scan can promise that a file is safe.</p>
 </div></section>
 
 <section class="wrap" id="safety">
@@ -175,18 +178,20 @@ details p{padding:0 0 20px;max-width:680px}
  <table>
   <tr><th scope="row">900 random team runs</th><td>Checked that every paid call had been approved</td></tr>
   <tr><th scope="row">3,000 damaged AI replies</th><td>Cut off, scrambled and endless answers, all handled safely</td></tr>
-  <tr><th scope="row">100,000 saved requests</th><td>About a year of heavy use. Myriad opened in 2.5 seconds</td></tr>
+  <tr><th scope="row">100,000 saved requests</th><td>About a year of heavy use. Version 0.19.0 opened in 2.5 seconds</td></tr>
+  <tr><th scope="row">13 security problems</th><td>Found in our own audit of 0.19.0. 12 are fixed in 0.19.1. The last is partly fixed and needs Apple’s developer certificate</td></tr>
+  <tr><th scope="row">A clean macOS 13</th><td>In a virtual machine, the 0.19.2 download opened, saved a test key in Keychain and chatted with a free local model</td></tr>
   <tr><th scope="row">12 main screens</th><td>No problems found by an automated accessibility check</td></tr>
  </table>
- <p class="sample">These are our own tests, run with simulated AI providers.</p>
+ <p class="sample">These are our own tests. All but the macOS 13 one used simulated AI providers.</p>
 </section>
 
 <section class="wrap get" id="download">
  <div>
   <h2>Meet your team</h2>
   <p>Try Demo mode first. It’s a recorded example that works offline and needs no key. Then connect your own and give Atlas a real job.</p>
-  <a class="button" href="https://github.com/ezyastral-cmyk/myriad/releases/download/v0.19.0/Myriad-0.19.0-mac-arm64.zip">Download Myriad 0.19.0</a>
-  <p class="small">120 MB zip. This early release hasn’t been tested with live AI providers yet, so start with a small limit.</p>
+  <a class="button" href="https://github.com/ezyastral-cmyk/myriad/releases/download/v0.19.2/Myriad-0.19.2-mac-arm64.zip">Download Myriad 0.19.2</a>
+  <p class="small">120 MB zip. Tested with free AI models running locally, but not with paid providers yet, so start with a small limit. Small local models can fail bigger team jobs.</p>
  </div>
  <div>
   <h3>Opening it the first time</h3>
@@ -194,7 +199,7 @@ details p{padding:0 0 20px;max-width:680px}
   <ol>
    <li>Unzip it and move Myriad to Applications.</li>
    <li>Open it once, then close the warning.</li>
-   <li>Go to <b>System Settings → Privacy &amp; Security</b> and choose <b>Open Anyway</b>.</li>
+   <li>Go to <b>System Settings → Privacy &amp; Security</b> and choose <b>Open Anyway</b>. macOS asks for your Mac password.</li>
   </ol>
  </div>
 </section>
@@ -205,10 +210,10 @@ details p{padding:0 0 20px;max-width:680px}
  <details><summary>Can it spend more than I approved?</summary><p>Myriad won’t start a request that could go over your limits, using the prices you confirmed. Your provider’s final bill can differ if its prices do, so set a limit with your provider too.</p></details>
  <details><summary>Where is my work saved?</summary><p>On your Mac. Myriad doesn’t encrypt saved runs, so anyone who can use your Mac account could read them.</p></details>
  <details><summary>Is it open source?</summary><p>Not at the moment. This page shows the virus scan, the tests and the file’s fingerprint so you can check as much as possible yourself.</p></details>
- <details><summary>How do I check my download?</summary><p>In Terminal, run shasum -a 256 on the zip. It should show:</p><code style="margin:-8px 0 20px">431cb927bd9b4cb60d1fe305dd6f9a1263511338a81b036c29b8eec4267203ce</code></details>
+ <details><summary>How do I check my download?</summary><p>In Terminal, run shasum -a 256 on the zip. It should show:</p><code style="margin:-8px 0 20px">bddc8ec6c118b7d68a50624d373e068b1af375db371a8c713ef34651503ad928</code></details>
  <details><summary>Something broke. Who do I tell?</summary><p><a href="https://github.com/ezyastral-cmyk/myriad/issues">Open an issue on GitHub</a> or message carotte0724 on Discord.</p></details>
 </section>
 </main>
-<footer><div class="wrap">Myriad isn’t affiliated with the AI providers it connects to, or with VirusTotal.</div></footer>
+<footer><div class="wrap"><p class="maker"><span>Made by</span><img src="montra-mark.png" alt="" width="236" height="233"><img class="name" src="montra-name.png" alt="MONTRA" width="620" height="60"></p>Myriad isn’t affiliated with the AI providers it connects to, or with VirusTotal.</div></footer>
 </body>
 </html>
